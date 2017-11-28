@@ -11,7 +11,7 @@ The purpose of this document is to list the points where PDFsam requires an Inte
 **@since** v3.0.0.M3  
 
 *PDFsam reads descriptions of premium modules to show in the dashboard.*  
-**@url** [http://www.pdfsam.org/whats-new](http://www.pdfsam.org/premium-modules)  
+**@url** [http://www.pdfsam.org/premium-modules](http://www.pdfsam.org/premium-modules)  
 **@since** v3.3.0  
 
 *Link to the PDFsam license in the (About panel).*  
