@@ -49,6 +49,14 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *default:* true   
 *description:* if not already set in the application preferences, tells PDFsam if it should fetch and show premium modules description in the modules dashboard  
 
+
+**org.pdfsam.settings.panel**  
+*values:* true|false  
+*default:* false   
+*description:* if set to true, PDFsam will start with no the settings panel   
+*since:* 4.0.0 
+ 
+
 Runtime arguments
 =============
 **-c**    
