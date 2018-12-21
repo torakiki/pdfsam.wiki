@@ -38,9 +38,9 @@ The purpose of this document is to list the points where PDFsam requires an Inte
 **@url** [http://www.pdfsam.org/support](http://www.pdfsam.org/support)  
 **@since** v3.0.0.M3  
 
-*Link to the PDFsam "Get started" video (About panel).*  
-**@url** [http://www.pdfsam.org/quickstart_video](http://www.pdfsam.org/quickstart_video)  
-**@since** v3.0.0.BETA  
+*Link to the PDFsam documentation (About panel).*  
+**@url** [https://pdfsam.org/documentation/](https://pdfsam.org/documentation/)  
+**@since** v3.3.6  
 
 *Link to the official PDFsam source code repository (About panel).*  
 **@url** [http://www.pdfsam.org/scm](http://www.pdfsam.org/scm)  
@@ -56,10 +56,6 @@ The purpose of this document is to list the points where PDFsam requires an Inte
 
 *Official PDFsam Twitter page (About panel).*  
 **@url** [http://www.pdfsam.org/twitter](http://www.pdfsam.org/twitter)  
-**@since** v3.0.0.BETA 
-
-*Official PDFsam Google Plus page (About panel).*  
-**@url** [http://www.pdfsam.org/gplus](http://www.pdfsam.org/gplus)  
 **@since** v3.0.0.BETA 
 
 *Official PDFsam Facebook page (About panel).*  
