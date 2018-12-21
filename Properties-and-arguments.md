@@ -49,14 +49,20 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *default:* true   
 *description:* if not already set in the application preferences, tells PDFsam if it should fetch and show premium modules description in the modules dashboard  
 
-
+@deprecated  
 **org.pdfsam.settings.panel**  
 *values:* true|false  
 *default:* false   
-*description:* if set to true, PDFsam will start with no the settings panel   
+*description:* deprecated, use org.pdfsam.disable.settings.panel   
 *since:* 4.0.0 
- 
 
+
+**org.pdfsam.disable.settings.panel**  
+*values:* true|false  
+*default:* false   
+*description:* if set to true, PDFsam will start with no the settings panel   
+*since:* 4.0.1 
+ 
 Runtime arguments
 =============
 **-c**    
@@ -121,4 +127,4 @@ A list of properties that can be set during the silent installation of the PDFsa
 
 Environment variables
 =============
-On Windows system the executable `pdfsam.exe` tries to find the most appropriate Java installation available on the system. You can override this behaviour by setting an environment variable called `PDFSAM_JAVA_PATH` to the path of the JRE you want to use.
+A OpenJDK 11 runtime is bundled since PDFsam Basic 4.0.0 but you can specify the path of a runtime installed on your machine using the environment variable called `PDFSAM_JAVA_PATH` and running PDFsam using one of the provided scripts in the `bin` sobdirectory.
