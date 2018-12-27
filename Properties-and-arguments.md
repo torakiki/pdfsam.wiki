@@ -70,6 +70,12 @@ Runtime arguments
 **--clean**  
 *description:* clears user preferences and locally stored information, starting PDFsam with default values. 
 
+**-v**    
+**-verbose**  
+**--verbose**  
+*description:* sets log levels to DEBUG providing a verbose output.   
+*since:* 4.0.1 
+
 **--workspace="/path/to/workspace"**  
 *description:* loads the given workspace. This has precedence over the application settings. 
 
