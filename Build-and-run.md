@@ -7,7 +7,7 @@ Prerequisites
 Build
 ===========
 * [clone the PDFsam repository](https://help.github.com/articles/cloning-a-repository/)   
-* Checkout the tag you want to build. Ex. `git checkout 4.0.0`   
+* Checkout the tag you want to build. Ex. `git checkout v4.0.0`   
 * run one of the following commands from the project root:  
 **Build and install the jars in the local repository executing all the unit test:**   
 `mvn clean install -Drelease`    
