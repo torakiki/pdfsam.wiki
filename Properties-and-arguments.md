@@ -49,6 +49,7 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *default:* true   
 *description:* if not already set in the application preferences, tells PDFsam if it should fetch and show premium modules description in the modules dashboard  
 
+
 @deprecated  
 **org.pdfsam.settings.panel**  
 *values:* true|false  
@@ -63,6 +64,20 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *description:* if set to true, PDFsam will start with no the settings panel   
 *since:* 4.0.1 
  
+
+**org.pdfsam.default.compression**  
+*values:* true|false  
+*default:* true   
+*description:* if not already set in the application preferences, tells the default value of the "Compress output file" checkbox   
+*since:* 4.2.0 
+
+ 
+**org.pdfsam.default.output.overwrite**  
+*values:* true|false  
+*default:* false   
+*description:* if not already set in the application preferences, tells the default value of the "Overwrite if already exists" checkbox   
+*since:* 4.2.0 
+
 Runtime arguments
 =============
 **-c**    
