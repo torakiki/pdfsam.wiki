@@ -146,6 +146,21 @@ A list of properties that can be set during the silent installation of the PDFsa
 *description:* if not already set in the application preferences, tells PDFsam if it should fetch and show premium modules description in the modules dashboard.  
 *since:* 3.2.5  
 
+
+**PDF_COMPRESSION**  
+*values:* true|false  
+*default:* true   
+*description:* if not already set in the application preferences, tells the default value of the "Compress output file" checkbox   
+*since:* 4.2.0 
+
+ 
+**OVERWRITE_OUTPUT**  
+*values:* true|false  
+*default:* false   
+*description:* if not already set in the application preferences, tells the default value of the "Overwrite if already exists" checkbox   
+*since:* 4.2.0 
+
+
 Environment variables
 =============
 A OpenJDK 11 runtime is bundled since PDFsam Basic 4.0.0 but you can specify the path of a runtime installed on your machine using the environment variable called `PDFSAM_JAVA_PATH` and running PDFsam using one of the provided scripts in the `bin` subdirectory.
