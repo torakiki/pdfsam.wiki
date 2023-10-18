@@ -86,6 +86,12 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *since:* 5.2.0 
 
 
+**org.pdfsam.default.prefix**  
+*values:* a prefix  
+*default:* default prefix  
+*description:* if no prefix is set in the application preferences, tells the default value for the "Prefix" field.   
+
+
 Runtime arguments
 =============
 **-c**    
