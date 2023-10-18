@@ -171,4 +171,4 @@ A list of properties that can be set during the silent installation of the PDFsa
 
 Environment variables
 =============
-A OpenJDK 11 runtime is bundled since PDFsam Basic 4.0.0 but you can specify the path of a runtime installed on your machine using the environment variable called `PDFSAM_JAVA_PATH` and running PDFsam using one of the provided scripts in the `bin` subdirectory.
+An OpenJDK runtime is bundled since PDFsam Basic 4.0.0 but you can specify the path of a runtime installed on your machine using the environment variable called `PDFSAM_JAVA_PATH` and running PDFsam using one of the provided scripts in the `bin` subdirectory.
