@@ -78,6 +78,14 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *description:* if not already set in the application preferences, tells the default value of the "Overwrite if already exists" checkbox   
 *since:* 4.2.0 
 
+
+**org.pdfsam.default.discard.bookmarks**  
+*values:* true|false  
+*default:* false   
+*description:* if not already set in the application preferences, tells the default value of the "Discard bookmarks" checkbox   
+*since:* 5.2.0 
+
+
 Runtime arguments
 =============
 **-c**    
