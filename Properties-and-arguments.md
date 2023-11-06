@@ -90,6 +90,7 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *values:* a prefix  
 *default:* default prefix  
 *description:* if no prefix is set in the application preferences, tells the default value for the "Prefix" field.   
+*since:* 5.2.0 
 
 
 Runtime arguments
@@ -173,6 +174,12 @@ A list of properties that can be set during the silent installation of the PDFsa
 *default:* false   
 *description:* if not already set in the application preferences, tells the default value of the "Overwrite if already exists" checkbox   
 *since:* 4.2.0 
+
+**PREFIX**  
+*values:* a string prefix  
+*default:* empty   
+*description:* if not already set in the application preferences, tells the default value of the "Prefix" field   
+*since:* 5.2.0 
 
 
 Environment variables
