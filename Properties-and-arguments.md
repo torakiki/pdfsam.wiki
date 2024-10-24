@@ -93,6 +93,13 @@ A list of system properties that users can configure to alter PDFsam behavior.
 *since:* 5.2.0 
 
 
+**org.pdfsam.default.pdf.version**  
+*values:* VERSION_1_2|VERSION_1_3|VERSION_1_4|VERSION_1_5|VERSION_1_7|VERSION_2_0  
+*default:* VERSION_1_5 
+*description:* if no prefix is set in the application preferences, tells the default value for the output PDF version.   
+*since:* 5.2.9 
+
+
 Runtime arguments
 =============
 **-c**    
