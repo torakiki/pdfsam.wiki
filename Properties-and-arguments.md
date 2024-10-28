@@ -188,6 +188,12 @@ A list of properties that can be set during the silent installation of the PDFsa
 *description:* if not already set in the application preferences, tells the default value of the "Prefix" field   
 *since:* 5.2.0 
 
+**PDF_VERSION**  
+*values:* VERSION_1_2|VERSION_1_3|VERSION_1_4|VERSION_1_5|VERSION_1_7|VERSION_2_0  
+*default:* VERSION_1_5  
+*description:* if no prefix is set in the application preferences, tells the default value for the output PDF version.   
+*since:* 5.2.9 
+
 
 Environment variables
 =============
